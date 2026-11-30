@@ -1,6 +1,6 @@
 {
   "targets": [
-    {"name": "GANTI_nama_teman_persis_seperti_di_daftar_chat"}
+    {"name": "REPLACE_with_friend_name_exactly_as_in_your_inbox"}
   ],
   "message": "🔥",
   "earliest_time": "00:01",
